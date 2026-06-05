@@ -69,5 +69,5 @@ To compile and execute the sequential demo suite instantly from your terminal, r
 Bash
 
 ```text
-mvn clean compile exec:java -Dexec.mainClass="org.calcute.combinatorics.ComboCalculator"
+mvn clean compile exec:java -Dexec.mainClass="org.calculate.combinatorics.ComboCalculator"
 ```

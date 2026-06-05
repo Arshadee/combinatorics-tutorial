@@ -1,4 +1,4 @@
-package org.calcute.combinatorics;
+package org.calculate.combinatorics;
 
 import java.util.ArrayList;
 import java.util.Arrays;
